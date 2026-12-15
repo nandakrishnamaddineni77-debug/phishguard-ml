@@ -10,7 +10,6 @@
 [![Model Accuracy](https://img.shields.io/badge/RF_Accuracy-99.57%25-2ed573?style=for-the-badge)](#-machine-learning-evaluation-metrics)
 [![Status](https://img.shields.io/badge/Status-Complete_&_Verified-blue?style=for-the-badge)](#)
 
-> **Class 12 (12th Standard) Computer Science Project**  
 > **Topic:** Advanced Phishing Website & Email Detection Using Machine Learning  
 > **Author:** M. Nanda Krishna ([nandakrishnamaddineni77@gmail.com](mailto:nandakrishnamaddineni77@gmail.com))
 
