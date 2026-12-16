@@ -1,0 +1,23 @@
+{
+  "name": "advanced-email-phishing-detection-suite",
+  "version": "2.0.0",
+  "description": "Advanced Phishing Website & Email Detection Using Machine Learning",
+  "scripts": {
+    "start": "npm --prefix server start",
+    "dev": "npm --prefix server start",
+    "train": "npm --prefix server run train",
+    "test": "npm --prefix server test"
+  },
+  "keywords": [
+    "phishing-detection",
+    "machine-learning",
+    "random-forest",
+    "cybersecurity",
+    "email-security",
+    "url-scanner",
+    "scikit-learn",
+    "flask"
+  ],
+  "author": "M. Nanda Krishna <nandakrishnamaddineni77@gmail.com>",
+  "license": "MIT"
+}
